@@ -8,4 +8,4 @@ export const testFlightURL: string | null = 'https://testflight.apple.com/join/V
  * The notarized .dmg of the Mac app that gets controlled. It's served from public/downloads/, copied there from
  * the app repo's scripts/release/mac-host-dmg.sh output (build/release/).
  */
-export const macAppURL: string | null = '/downloads/Remote-for-Mac-Host-1.0.dmg';
+export const macAppURL: string | null = '/downloads/Remote-for-Mac-Host-1.1.dmg';
