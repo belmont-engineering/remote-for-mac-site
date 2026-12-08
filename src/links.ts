@@ -1,7 +1,7 @@
 // Where the two buttons on the page go. Leave a link as null and its button shows "Coming soon".
 // When the beta opens, paste the links in, commit and push: Vercel redeploys the site.
 
-/** The TestFlight public link for the viewer app (iPhone, iPad and Mac), e.g. https://testflight.apple.com/join/AbCdEf12 */
+/** The TestFlight public link for the viewer app (iPhone and iPad), e.g. https://testflight.apple.com/join/AbCdEf12 */
 export const testFlightURL: string | null = 'https://testflight.apple.com/join/VbQSn9Fn';
 
 /**
